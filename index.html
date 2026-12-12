@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweet Crumbs Bakery</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="my.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top">
+<div class="container">
+<a class="navbar-brand d-flex align-items-center" href="#home"><img src="images/logo.png" alt="Sweet Crumbs logo" width="36" height="36" class="me-2">Sweet Crumbs</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav">
+<ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#prices">Prices</a></li>
+<li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+<ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="#order">Place an Order</a></li>
+<li><a class="dropdown-item" href="#about">About Us</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="#contact">Contact</a></li>
+</ul>
+</li>
+<li class="nav-item ms-lg-2">
+<button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<header id="home">
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+<button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+<button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+</div>
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="images/wide-bread.jpg" class="d-block w-100" alt="Bread" style="max-height: 500px; object-fit: cover;">
+<div class="carousel-caption">
+<h2>Fresh Bread Every Morning</h2>
+<p class="d-none d-md-block">Baked before sunrise and ready when you are.</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="images/wide-cake.jpg" class="d-block w-100" alt="Cake" style="max-height: 500px; object-fit: cover;">
+<div class="carousel-caption">
+<h2>Cakes for Every Occasion</h2>
+<p class="d-none d-md-block">Soft sponge, fresh cream and your favourite flavours.</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="images/wide-croissant.jpg" class="d-block w-100" alt="Croissant" style="max-height: 500px; object-fit: cover;">
+<div class="carousel-caption">
+<h2>Buttery Croissants</h2>
+<p class="d-none d-md-block">Flaky layers with a golden crust.</p>
+</div>
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+</header>
+
+<section id="about" class="container py-5">
+<h2 class="section-title">About Us</h2>
+<div class="row align-items-center g-4">
+<div class="col-md-7">
+<p>Sweet Crumbs is a small neighbourhood bakery. We bake bread, cakes, cookies and pastries every day using simple ingredients and our own recipes.</p>
+<p class="mb-0">Visit us in the morning for warm bread or order a custom cake for your celebration.</p>
+</div>
+<div class="col-md-5 text-center">
+<span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Open every day from 8 AM to 9 PM">
+<button class="btn btn-outline-primary" type="button" style="pointer-events: none;">Opening Hours</button>
+</span>
+</div>
+</div>
+</section>
+
+<section id="menu" class="container pb-5">
+<h2 class="section-title">Our Menu</h2>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+<div class="col">
+<div class="card h-100">
+<img src="images/bread.jpg" class="card-img-top" alt="Bread">
+<div class="card-body">
+<h5 class="card-title">Country Loaf</h5>
+<p class="card-text">A crusty loaf with a soft inside, baked every morning.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100">
+<img src="images/cake.jpg" class="card-img-top" alt="Cake">
+<div class="card-body">
+<h5 class="card-title">Strawberry Cake</h5>
+<p class="card-text">Light sponge layers with cream and fresh strawberries.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100">
+<img src="images/cookies.jpg" class="card-img-top" alt="Cookies">
+<div class="card-body">
+<h5 class="card-title">Choco Chip Cookies</h5>
+<p class="card-text">Crunchy edges, chewy centre and plenty of chocolate.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100">
+<img src="images/croissant.jpg" class="card-img-top" alt="Croissant">
+<div class="card-body">
+<h5 class="card-title">Butter Croissant</h5>
+<p class="card-text">Flaky golden layers made with real butter.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100">
+<img src="images/donut.jpg" class="card-img-top" alt="Donut">
+<div class="card-body">
+<h5 class="card-title">Pink Glazed Donut</h5>
+<p class="card-text">Soft ring donut covered with a sweet pink glaze.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100">
+<img src="images/pie.jpg" class="card-img-top" alt="Pie">
+<div class="card-body">
+<h5 class="card-title">Cherry Pie</h5>
+<p class="card-text">Buttery crust filled with sweet and tangy cherries.</p>
+</div>
+<div class="card-footer"><a href="#order" class="btn btn-primary btn-sm">Order</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="prices" class="container pb-5">
+<h2 class="section-title">Price List</h2>
+<div class="table-responsive">
+<table class="table table-striped table-hover align-middle">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Item</th>
+<th scope="col">Size</th>
+<th scope="col">Price (Rs.)</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">1</th><td>Country Loaf</td><td>Regular</td><td>350</td></tr>
+<tr><th scope="row">2</th><td>Strawberry Cake</td><td>1 pound</td><td>1800</td></tr>
+<tr><th scope="row">3</th><td>Choco Chip Cookies</td><td>Box of 6</td><td>600</td></tr>
+<tr><th scope="row">4</th><td>Butter Croissant</td><td>Single</td><td>250</td></tr>
+<tr><th scope="row">5</th><td>Pink Glazed Donut</td><td>Single</td><td>200</td></tr>
+<tr><th scope="row">6</th><td>Cherry Pie</td><td>Slice</td><td>300</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="faq" class="container pb-5">
+<h2 class="section-title">Frequently Asked Questions</h2>
+<div class="accordion" id="faqAccordion">
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">What time do you open?</button>
+</h3>
+<div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+<div class="accordion-body">We open every day at 8 AM and close at 9 PM.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Do you take custom cake orders?</button>
+</h3>
+<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+<div class="accordion-body">Yes, custom cakes need two days notice.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Do you deliver?</button>
+</h3>
+<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+<div class="accordion-body">We deliver within the city for orders above Rs. 1500.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Which payment methods do you accept?</button>
+</h3>
+<div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+<div class="accordion-body">We accept cash and bank transfer.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="order" class="container pb-5">
+<h2 class="section-title">Place an Order</h2>
+<div class="row justify-content-center">
+<div class="col-lg-8">
+<div class="card shadow-sm">
+<div class="card-body p-4">
+<form class="row g-3 needs-validation" id="orderForm" novalidate>
+<div class="col-md-6">
+<label for="custName" class="form-label">Full Name</label>
+<input type="text" class="form-control" id="custName" required>
+<div class="invalid-feedback">Please enter your name.</div>
+</div>
+<div class="col-md-6">
+<label for="custEmail" class="form-label">Email</label>
+<input type="email" class="form-control" id="custEmail" required>
+<div class="invalid-feedback">Please enter a valid email address.</div>
+</div>
+<div class="col-md-6">
+<label for="custItem" class="form-label">Item</label>
+<select class="form-select" id="custItem" required>
+<option value="">Choose...</option>
+<option>Country Loaf</option>
+<option>Strawberry Cake</option>
+<option>Choco Chip Cookies</option>
+<option>Butter Croissant</option>
+<option>Pink Glazed Donut</option>
+<option>Cherry Pie</option>
+</select>
+<div class="invalid-feedback">Please select an item.</div>
+</div>
+<div class="col-md-6">
+<label for="custQty" class="form-label">Quantity</label>
+<input type="number" class="form-control" id="custQty" min="1" max="20" required>
+<div class="invalid-feedback">Enter a quantity between 1 and 20.</div>
+</div>
+<div class="col-12">
+<label for="custNote" class="form-label">Message</label>
+<textarea class="form-control" id="custNote" rows="3" required></textarea>
+<div class="invalid-feedback">Please write a short message.</div>
+</div>
+<div class="col-12">
+<button type="submit" class="btn btn-primary">Send Order</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title" id="loginModalLabel">Login</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+</div>
+<form>
+<div class="modal-body">
+<div class="mb-3">
+<label for="loginEmail" class="form-label">Email</label>
+<input type="email" class="form-control" id="loginEmail">
+</div>
+<div class="mb-3">
+<label for="loginPassword" class="form-label">Password</label>
+<input type="password" class="form-control" id="loginPassword">
+</div>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+<button type="submit" class="btn btn-primary">Login</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+<div id="orderToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+<div class="toast-header">
+<strong class="me-auto">Sweet Crumbs</strong>
+<small>Just now</small>
+<button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+</div>
+<div class="toast-body">Your order has been sent.</div>
+</div>
+</div>
+
+<footer id="contact" class="py-4 mt-4">
+<div class="container">
+<div class="row gy-3">
+<div class="col-md-4">
+<h5>Sweet Crumbs</h5>
+<p class="mb-0">Fresh bakes every day.</p>
+</div>
+<div class="col-md-4">
+<h5>Contact</h5>
+<ul class="list-unstyled mb-0">
+<li>hello@sweetcrumbs.example</li>
+<li>Open daily, 8 AM to 9 PM</li>
+</ul>
+</div>
+<div class="col-md-4">
+<h5>Links</h5>
+<ul class="list-unstyled mb-0">
+<li><a href="#menu">Menu</a></li>
+<li><a href="#prices">Prices</a></li>
+<li><a href="#order">Order</a></li>
+</ul>
+</div>
+</div>
+<hr>
+<p class="text-center mb-0">&copy; Sweet Crumbs Bakery</p>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+  new bootstrap.Tooltip(el);
+});
+const orderForm = document.getElementById('orderForm');
+orderForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+  event.stopPropagation();
+  if (orderForm.checkValidity()) {
+    bootstrap.Toast.getOrCreateInstance(document.getElementById('orderToast')).show();
+    orderForm.reset();
+    orderForm.classList.remove('was-validated');
+  } else {
+    orderForm.classList.add('was-validated');
+  }
+});
+</script>
+</body>
+</html>

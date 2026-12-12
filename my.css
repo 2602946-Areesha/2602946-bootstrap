@@ -1,0 +1,47 @@
+:root {
+  --bs-primary: #d6788c;
+  --bs-primary-rgb: 214, 120, 140;
+  --bs-link-color: #b85a70;
+  --bs-body-bg: #fffaf3;
+}
+body {
+  font-family: Georgia, "Times New Roman", serif;
+}
+.btn-primary {
+  --bs-btn-bg: #d6788c;
+  --bs-btn-border-color: #d6788c;
+  --bs-btn-hover-bg: #b85a70;
+  --bs-btn-hover-border-color: #b85a70;
+  --bs-btn-active-bg: #a34c61;
+  --bs-btn-active-border-color: #a34c61;
+}
+.navbar-brand {
+  color: #b85a70;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.section-title {
+  color: #b85a70;
+  border-bottom: 3px solid #f6d58e;
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 1.5rem;
+}
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 8px;
+}
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.table thead {
+  background-color: #f6d58e;
+}
+footer {
+  background-color: #f9e3e8;
+  color: #6b3a47;
+}
